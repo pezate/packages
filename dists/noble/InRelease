@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: pezate
+Label: pezate
+Suite: noble
+Codename: noble
+Date: Sat, 26 Dec 2026 20:38:25 UTC
+Valid-Until: Fri, 26 Mar 2027 20:38:25 UTC
+Architectures: amd64
+Components: main
+Acquire-By-Hash: yes
+SHA256:
+ 5d69567935fc5893305ec876674c90c55d4f9bffed310a65fbe6297daa96557c 949 main/binary-amd64/Packages
+ a5de724ef19bbd96b2051302085d82a9a364f3e0e1181290c56141e0b139b2f1 972 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+wsFzBAEBCAAdBQJrMsXpFiEEmvsBhwoThq0yppqMKrox0S9A9xsACgkQKrox0S9A
+9xvq1g//W/ChKl9DbAcsM6D7WRGJ46WserCGuaBW7I9rhdV+PC/iqti6UR5YAovz
+y69IcaLDnKxkE+ET61mPZ7eovkvXvJCp0ZD835iM9zmR2jW6R/ulg82pLTjgycR9
+qG1Pa0a4e+ff1UjjzX4f69a2yPnhGTJO+VXg0P84X9jTFcMfghDtm/s9uwr304E8
+O3dgutH6UNnFQvp0oxmqFlbLRKgp7dXO6zPqMI26NSqtZBr1/UDrk3DsleC+u3sA
+0NceEQOnZ91ZqSgO7KvoIyUWx356qJiOqUVLiagkAsREndYYpPCvrPKjn5lmYbaj
+pT9a3WBQ3MekrN2r5cB9suRsdNWTSjo8kzlYvX5Lgdx6H9CNDE0iaNfDK7IkFnVn
+2ckXj8ih2bemVaKUyio8A0yTUONnIDzuvJN3gUPtOnZvMnaT9FvJsbgQYx6THWVk
+R4c6y+GkMFdGbYkqN7aR3DQJvzwI94c1Mcd131c7yuV+e1qLMg6x4XaE1SqlTFP/
+ndbBI2+SYZ7CnTEfCFKXZg+Hc8J71CP29wQ373Vys29lG7WHOOgeZAkEqHWC8tPq
+TxIHJO1blwuZiOuCwcmmqwk55VRfPGwcjSh+b37t+56qqwuiWS2/kHH7/cyfycu0
+LxwxlXfQVUrHP8l7i7ny9vMn4sIajM5Z+knGNQ2XJ2pVaoThcgY=
+=kPdv
+-----END PGP SIGNATURE-----

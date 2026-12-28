@@ -1,0 +1,18 @@
+Package: pezate
+Version: 0.5.1-1~ubuntu24.04.1
+Architecture: amd64
+Maintainer: The pezate Authors <359349708+hi-i-am-qurie@users.noreply.github.com>
+Installed-Size: 49817
+Depends: libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), libgcc-s1 (>= 4.2), libssl3 (>= 3.0.0), systemd (>= 252), polkitd, packagekit, distro-info-data, ca-certificates, gpgv, ubuntu-keyring, openssh-client, apt, passwd
+Recommends: snapper, btrfs-progs, sudo
+Section: admin
+Priority: optional
+Homepage: https://github.com/pezate/pezate
+Description: patch agent with rollback plans and human approval (preview)
+ pezate watches vulnerability notices, prepares update plans that can be
+ rolled back, and applies them only after a person approves.
+ .
+ Preview release for disposable and personal machines. Do not use in production.
+Filename: pool/main/p/pezate/pezate_0.5.1-1.ubuntu24.04.1_amd64.deb
+Size: 8169424
+SHA256: ac4c6e853cfa24919cfc3a571d80764e7438451834bf965d8507bd43d8e4be66
